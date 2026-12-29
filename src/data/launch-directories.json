@@ -2531,6 +2531,22 @@
       "drSource": null,
       "network": false,
       "notes": "Crowdfunding site, not a SaaS directory. Only useful if you are running a funding campaign."
+    },
+    {
+      "id": "rankinpublic",
+      "name": "RankInPublic",
+      "url": "https://rankinpublic.xyz",
+      "category": "Launch platform",
+      "audience": "Indie founders & AI agents",
+      "priceTier": "freemium",
+      "priceLabel": "Free or $39",
+      "priceAmount": 39,
+      "priceCertainty": "confirmed",
+      "dofollow": "yes",
+      "dr": 55,
+      "drSource": "site-stated-2026-12-29",
+      "network": false,
+      "notes": "Zero-auth REST API (POST https://rankinpublic.xyz/api/agent/submit) and Streamable HTTP MCP (https://rankinpublic.xyz/api/mcp). Instant listing with free permanent DR 55 dofollow backlink via homepage badge or social mention; optional $39 badgeless dofollow."
     }
   ]
 }
